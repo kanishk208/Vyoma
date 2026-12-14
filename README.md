@@ -86,11 +86,6 @@ See [CONTRIBUTING.md](CONTRIBUTING.md) for the full field list and the review pr
 Records the build currently flags (value not in the abstract; check the paper body): `h0-2013-hinshaw-wmap9`,
 `h0-2021-alam-eboss`, `h0-2025-desi-dr2-bao`.
 
-## Deploy
-
-Push to GitHub and enable Pages with "GitHub Actions" as the source. The workflow validates, builds and publishes `site/`.
-Then set `REPO_URL` in `site/js/config.js` so "Report a correction" links point at your issue tracker.
-
 ## Credits and licences
 
 - Sky viewer: [Aladin Lite v3](https://aladin.cds.unistra.fr/AladinLite/) (CDS). Image surveys from the CDS HiPS network; each survey's credit is shown in the sky view.
