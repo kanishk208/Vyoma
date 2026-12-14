@@ -1,0 +1,33 @@
+# DRAFT seed record. Values were typed from memory of the paper and must be
+# checked against the original before status can become 'verified'.
+id: h0-2018-planck
+short_name: Planck 2018
+parameter: H0
+value: 67.4
+err_low: 0.5
+err_high: 0.5
+unit: km/s/Mpc
+as_reported: H0 = (67.4 ± 0.5) km/s/Mpc
+source_location: abstract
+method: cmb
+probe: cmb-power-spectra
+datasets:
+- planck-2018
+calibrators: []
+model: lcdm
+priors:
+  tags:
+  - flat-geometry
+  text: Base ΛCDM, TT,TE,EE+lowE+lensing.
+paper:
+  arxiv: '1807.06209'
+  refereed: true
+footprint:
+  type: allsky
+  survey: planck
+supersedes:
+- h0-2015-planck
+entered_by: vyoma-seed
+verified_by: []
+date_entered: '2026-12-13'
+status: draft

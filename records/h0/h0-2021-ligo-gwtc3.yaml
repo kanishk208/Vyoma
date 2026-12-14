@@ -1,0 +1,30 @@
+﻿# DRAFT seed record. Values typed from the paper abstract and must be
+# checked against the paper before status can become 'verified'.
+id: h0-2021-ligo-gwtc3
+short_name: GWTC-3 sirens
+parameter: H0
+value: 68.0
+err_low: 7.0
+err_high: 12.0
+unit: km/s/Mpc
+as_reported: H0 = 68 +12 −7 km/s/Mpc (combined with GW170817 and its counterpart)
+source_location: abstract
+method: gw-siren
+probe: dark-sirens
+datasets:
+- gwtc-3
+- ligo-virgo-o2
+calibrators: []
+model: lcdm
+priors:
+  tags:
+  - flat-geometry
+  text: Combines GW170817 bright siren with dark sirens and a galaxy catalog.
+paper:
+  arxiv: '2111.03604'
+sky_objects:
+- ngc4993
+entered_by: vyoma-seed
+verified_by: []
+date_entered: '2026-12-13'
+status: draft

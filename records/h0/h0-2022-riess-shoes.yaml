@@ -1,0 +1,56 @@
+﻿# DRAFT seed record. Values were typed from memory of the paper and must be
+# checked against the original before status can become 'verified'.
+id: h0-2022-riess-shoes
+short_name: SH0ES 2022
+parameter: H0
+value: 73.04
+err_low: 1.04
+err_high: 1.04
+unit: km/s/Mpc
+as_reported: H0 = 73.04 ± 1.04 km/s/Mpc
+source_location: abstract
+method: distance-ladder
+probe: cepheids-snia
+datasets:
+- shoes-hst
+- pantheon-plus
+- gaia-parallaxes
+calibrators:
+- ngc4258
+- lmc
+- mw-cepheid-parallaxes
+model: model-independent
+priors:
+  tags:
+  - none
+redshift_range:
+- 0.0233
+- 0.15
+paper:
+  arxiv: '2112.04510'
+  refereed: true
+sky_objects:
+- m101
+- ngc1309
+- ngc1365
+- ngc1448
+- ngc2442
+- ngc3021
+- ngc3370
+- ngc3972
+- ngc3982
+- ngc4038
+- ngc4424
+- ngc4536
+- ngc4639
+- ngc5584
+- ngc5917
+- ngc7250
+- ugc9391
+supersedes:
+- h0-2021-riess-gaia
+notes: Baseline result including systematics; 42 SNe Ia in 37 Cepheid hosts.
+entered_by: vyoma-seed
+verified_by: []
+date_entered: '2026-12-13'
+status: draft

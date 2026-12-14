@@ -1,0 +1,53 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <title>Vyoma</title>
+  <meta name="description" content="Vyoma is an open atlas where the night sky is the catalog of cosmology results. Explore the sky and compare every measurement of the Hubble constant.">
+  <meta name="theme-color" content="#050608">
+  <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' fill='%23050608'/%3E%3Cpath d='M7 9 L16 25 L25 9' stroke='%23ffb454' stroke-width='2' fill='none'/%3E%3C/svg%3E">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Instrument+Serif:ital@0;1&family=Inter:wght@300;400;500;600&family=JetBrains+Mono:wght@400;500&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="css/style.css">
+  <script src="https://cdnjs.cloudflare.com/ajax/libs/d3/7.9.0/d3.min.js" defer></script>
+  <script src="https://aladin.cds.unistra.fr/AladinLite/api/v3/latest/aladin.js" charset="utf-8" async></script>
+</head>
+<body>
+  <canvas id="stars" aria-hidden="true"></canvas>
+
+  <header class="top" id="top">
+    <a class="brand" href="#/sky" aria-label="Vyoma home">
+      <span class="brand-word">Vyoma</span><span class="brand-deva" lang="sa">व्योम</span>
+    </a>
+    <nav class="nav" aria-label="Views">
+      <a href="#/sky" data-view="sky">Sky</a>
+      <a href="#/results" data-view="results">Measurements</a>
+      <a href="#/graph" data-view="graph">Connections</a>
+      <a href="#/tension" data-view="tension">Tension</a>
+      <a href="#/about" data-view="about">About</a>
+      <span class="nav-ind" aria-hidden="true"></span>
+    </nav>
+    <div class="search" role="search">
+      <input id="search" type="search" autocomplete="off" spellcheck="false" placeholder="Search the sky" aria-label="Search objects, measurements or coordinates">
+      <kbd>/</kbd>
+      <ul id="search-results" class="search-results" hidden></ul>
+    </div>
+  </header>
+
+  <main>
+    <section id="view-sky" class="view-sky" hidden>
+      <div id="aladin" class="sky-canvas"></div>
+      <div class="sky-vignette" aria-hidden="true"></div>
+      <div id="sky-ui"></div>
+      <aside id="sky-panel" class="objpanel" aria-live="polite"></aside>
+      <div id="sky-intro" class="intro" hidden></div>
+    </section>
+    <section id="view-main" class="view-main" hidden></section>
+  </main>
+
+  <noscript><p style="padding:120px 40px">Vyoma needs JavaScript to draw the sky and the plots.</p></noscript>
+  <script type="module" src="js/main.js"></script>
+</body>
+</html>

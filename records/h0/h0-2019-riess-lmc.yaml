@@ -1,0 +1,33 @@
+# DRAFT seed record. Values typed from the paper abstract and must be
+# checked against the paper before status can become 'verified'.
+id: h0-2019-riess-lmc
+short_name: SH0ES 2019
+parameter: H0
+value: 74.03
+err_low: 1.42
+err_high: 1.42
+unit: km/s/Mpc
+as_reported: H0 = 74.03 ± 1.42 km/s/Mpc
+source_location: abstract
+method: distance-ladder
+probe: cepheids-snia
+datasets:
+- shoes-hst
+calibrators:
+- ngc4258
+- lmc
+- mw-cepheid-parallaxes
+model: model-independent
+priors:
+  tags:
+  - none
+paper:
+  arxiv: '1903.07603'
+  refereed: true
+supersedes:
+- h0-2016-riess-shoes
+notes: Adds HST photometry of 70 long-period Cepheids in the LMC.
+entered_by: vyoma-seed
+verified_by: []
+date_entered: '2026-12-13'
+status: draft

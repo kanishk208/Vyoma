@@ -1,0 +1,35 @@
+# DRAFT seed record. Values were typed from memory of the paper and must be
+# checked against the original before status can become 'verified'.
+id: h0-2020-pesce-mcp
+short_name: Megamasers 2020
+parameter: H0
+value: 73.9
+err_low: 3.0
+err_high: 3.0
+unit: km/s/Mpc
+as_reported: H0 = 73.9 ± 3.0 km/s/Mpc
+source_location: abstract
+method: megamaser
+probe: maser-disks
+datasets:
+- mcp
+calibrators: []
+model: model-independent
+priors:
+  tags:
+  - none
+paper:
+  arxiv: '2001.09213'
+  refereed: true
+sky_objects:
+- ugc3789
+- ngc6264
+- ngc6323
+- ngc5765b
+- cgcg074-064
+- ngc4258
+notes: Geometric distances to six maser galaxies; independent of the distance ladder.
+entered_by: vyoma-seed
+verified_by: []
+date_entered: '2026-12-13'
+status: draft

@@ -1,0 +1,31 @@
+# DRAFT seed record. Value checked against the arXiv abstract by the build audit;
+# still needs a second human reviewer before status can become 'verified'.
+id: h0-2025-louis-act-dr6
+short_name: P-ACT-LB 2025
+parameter: H0
+value: 68.22
+err_low: 0.36
+err_high: 0.36
+unit: km/s/Mpc
+as_reported: $H_0=68.22\pm0.36$ km/s/Mpc
+source_location: abstract
+method: cmb
+probe: cmb-power-spectra
+datasets:
+- act-dr6
+- planck-2018
+- desi-dr1-bao
+calibrators: []
+model: lcdm
+priors:
+  tags:
+  - flat-geometry
+  text: ACT DR6 + Planck (P-ACT) power spectra, combined with ACT and Planck CMB lensing and DESI DR1 BAO.
+paper:
+  arxiv: '2503.14452'
+notes: Combination result; shares Planck data with Planck 2018 and DESI DR1 BAO with the DESI record, so it is
+  not independent of either. The abstract also quotes 68.43 ± 0.27 when DESI DR2 replaces DR1.
+entered_by: vyoma-seed
+verified_by: []
+date_entered: '2026-12-13'
+status: draft

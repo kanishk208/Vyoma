@@ -1,0 +1,30 @@
+﻿# DRAFT seed record. Values typed from the paper abstract and must be
+# checked against the paper before status can become 'verified'.
+id: h0-2024-grillo-refsdal
+short_name: SN Refsdal 2024
+parameter: H0
+value: 65.1
+err_low: 3.4
+err_high: 3.5
+unit: km/s/Mpc
+as_reported: H0 = 65.1 +3.5 −3.4 km/s/Mpc
+source_location: abstract
+method: time-delay-lensing
+probe: lensed-supernova
+datasets:
+- hst-refsdal
+calibrators: []
+model: wcdm
+priors:
+  tags:
+  - none
+  text: Open wCDM, no priors from other cosmological experiments; reference cluster mass model.
+paper:
+  arxiv: '2401.10980'
+  refereed: true
+sky_objects:
+- refsdal
+entered_by: vyoma-seed
+verified_by: []
+date_entered: '2026-12-13'
+status: draft

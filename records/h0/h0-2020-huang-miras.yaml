@@ -1,0 +1,30 @@
+# DRAFT seed record. Values were typed from memory of the paper and must be
+# checked against the original before status can become 'verified'.
+id: h0-2020-huang-miras
+short_name: Miras 2020
+parameter: H0
+value: 73.3
+err_low: 4.0
+err_high: 4.0
+unit: km/s/Mpc
+as_reported: H0 = 73.3 ± 4.0 km/s/Mpc
+source_location: abstract
+method: distance-ladder
+probe: miras-snia
+datasets:
+- mira-hst
+calibrators:
+- ngc4258
+model: model-independent
+priors:
+  tags:
+  - none
+paper:
+  arxiv: '1908.10883'
+  refereed: true
+sky_objects:
+- ngc1559
+entered_by: vyoma-seed
+verified_by: []
+date_entered: '2026-12-13'
+status: draft

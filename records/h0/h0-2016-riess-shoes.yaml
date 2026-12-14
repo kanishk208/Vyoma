@@ -1,0 +1,40 @@
+# DRAFT seed record. Values were typed from memory of the paper and must be
+# checked against the original before status can become 'verified'.
+id: h0-2016-riess-shoes
+short_name: SH0ES 2016
+parameter: H0
+value: 73.24
+err_low: 1.74
+err_high: 1.74
+unit: km/s/Mpc
+as_reported: H0 = 73.24 ± 1.74 km/s/Mpc
+source_location: abstract
+method: distance-ladder
+probe: cepheids-snia
+datasets:
+- shoes-hst
+calibrators:
+- ngc4258
+- lmc
+- mw-cepheid-parallaxes
+model: model-independent
+priors:
+  tags:
+  - none
+paper:
+  arxiv: '1604.01424'
+  refereed: true
+sky_objects:
+- ngc1309
+- ngc3021
+- ngc3370
+- ngc3982
+- ngc4038
+- ngc4536
+- ngc4639
+- ngc5584
+- m101
+entered_by: vyoma-seed
+verified_by: []
+date_entered: '2026-12-13'
+status: draft

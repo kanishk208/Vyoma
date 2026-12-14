@@ -1,0 +1,133 @@
+# Datasets referenced by records. Two results that list the same dataset
+# are linked in the shared-data graph.
+
+shoes-hst:
+  name: SH0ES HST Cepheid program
+  kind: instrument-program
+  url: https://archive.stsci.edu/hlsp/shoes
+  description: HST Cepheid photometry in SN Ia host galaxies and anchors.
+pantheon-plus:
+  name: Pantheon+
+  kind: sample
+  url: https://github.com/PantheonPlusSH0ES/DataRelease
+  description: 1550 spectroscopically confirmed SNe Ia (1701 light curves).
+cchp-hst:
+  name: Carnegie-Chicago Hubble Program (HST)
+  kind: instrument-program
+  description: HST TRGB distances to SN Ia hosts.
+cchp-jwst:
+  name: Carnegie-Chicago Hubble Program (JWST)
+  kind: instrument-program
+  description: JWST TRGB, JAGB and Cepheid distances to SN Ia hosts.
+csp:
+  name: Carnegie Supernova Project
+  kind: sample
+  url: https://csp.obs.carnegiescience.edu/
+  description: Optical/NIR SN Ia light curves (CSP-I and CSP-II).
+planck-2018:
+  name: Planck 2018 (PR3) CMB
+  kind: survey
+  url: https://pla.esac.esa.int/
+  footprint: allsky
+planck-2015:
+  name: Planck 2015 (PR2) CMB
+  kind: survey
+  url: https://pla.esac.esa.int/
+  footprint: allsky
+wmap-9:
+  name: WMAP 9-year
+  kind: survey
+  url: https://lambda.gsfc.nasa.gov/product/wmap/dr5/
+  footprint: allsky
+act-dr6:
+  name: ACT DR6
+  kind: survey
+  url: https://act.princeton.edu/
+spt-3g-2018:
+  name: SPT-3G 2018 field
+  kind: survey
+  description: 1500 deg² southern field, TT/TE/EE.
+desi-dr1-bao:
+  name: DESI DR1 BAO
+  kind: survey
+  url: https://data.desi.lbl.gov/doc/releases/dr1/
+desi-dr2-bao:
+  name: DESI DR2 BAO
+  kind: survey
+sdss-bao:
+  name: SDSS BAO (MGS, BOSS, eBOSS)
+  kind: survey
+  url: https://www.sdss.org/
+  description: SDSS galaxy, quasar and Lyman-α BAO from MGS, BOSS and eBOSS.
+6dfgs:
+  name: 6dF Galaxy Survey BAO
+  kind: survey
+bbn-deuterium:
+  name: Primordial deuterium (BBN prior on ω_b)
+  kind: prior
+  description: ω_b prior from D/H in quasar absorbers plus BBN theory.
+h0licow-lenses:
+  name: H0LiCOW lensed quasars
+  kind: sample
+  url: https://shsuyu.github.io/H0LiCOW/site/
+tdcosmo-lenses:
+  name: TDCOSMO lensed quasars
+  kind: sample
+  url: http://www.tdcosmo.org/
+cosmograil:
+  name: COSMOGRAIL time-delay monitoring
+  kind: instrument-program
+  url: https://www.epfl.ch/labs/lastro/scientific-activities/cosmograil/
+mcp:
+  name: Megamaser Cosmology Project
+  kind: sample
+  url: https://safe.nrao.edu/wiki/bin/view/Main/MegamaserCosmologyProject
+ligo-virgo-o2:
+  name: LIGO/Virgo O2 (GW170817)
+  kind: instrument-program
+  url: https://gwosc.org/
+sparc:
+  name: SPARC rotation curves
+  kind: sample
+  url: http://astroweb.cwru.edu/SPARC/
+sbf-ir-sample:
+  name: HST/WFC3-IR SBF sample
+  kind: sample
+snii-sample:
+  name: Type II supernova sample (de Jaeger+ 2020)
+  kind: sample
+hst-refsdal:
+  name: HST imaging of SN Refsdal / MACS J1149
+  kind: instrument-program
+mira-hst:
+  name: HST Mira program (NGC 1559)
+  kind: instrument-program
+edd-trgb:
+  name: Extragalactic Distance Database TRGB
+  kind: compilation
+  url: https://edd.ifa.hawaii.edu/
+  description: Homogeneous TRGB distances from HST archival imaging.
+cosmicflows:
+  name: Cosmicflows-4 Tully-Fisher
+  kind: compilation
+  url: https://edd.ifa.hawaii.edu/
+jwst-h0pe:
+  name: JWST PEARLS imaging of SN H0pe
+  kind: instrument-program
+gwtc-3:
+  name: GWTC-3 gravitational-wave catalog
+  kind: sample
+  url: https://gwosc.org/
+planck-2013:
+  name: Planck 2013 (PR1) CMB
+  kind: survey
+  url: https://pla.esac.esa.int/
+  footprint: allsky
+act-dr4:
+  name: ACT DR4
+  kind: survey
+  url: https://act.princeton.edu/
+gaia-parallaxes:
+  name: Gaia parallaxes (Milky Way Cepheids)
+  kind: survey
+  url: https://www.cosmos.esa.int/web/gaia

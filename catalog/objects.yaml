@@ -1,0 +1,69 @@
+# Sky objects referenced by records (as calibrators or sky_objects).
+# `resolve` is the name sent to the CDS Sesame resolver at build time.
+# Positions are cached in cache/objects.json; set `ra`/`dec` here to override.
+
+# --- Distance-ladder anchors -------------------------------------------------
+ngc4258:
+  name: NGC 4258
+  resolve: NGC 4258
+  kind: galaxy
+  aliases: [M106, Messier 106]
+  role: Geometric anchor (water-maser disk distance)
+lmc:
+  name: Large Magellanic Cloud
+  resolve: LMC
+  kind: satellite-galaxy
+  aliases: [LMC]
+  role: Geometric anchor (detached eclipsing binaries)
+smc:
+  name: Small Magellanic Cloud
+  resolve: SMC
+  kind: satellite-galaxy
+  aliases: [SMC]
+  role: Secondary anchor (detached eclipsing binaries)
+mw-cepheid-parallaxes:
+  name: Milky Way Cepheid parallaxes
+  kind: calibration-set
+  role: Geometric anchor (HST and Gaia parallaxes of Galactic Cepheids)
+
+# --- SN Ia host galaxies with Cepheid distances (subset of SH0ES) ------------
+m101: { name: M101, resolve: M101, kind: galaxy, aliases: [NGC 5457], role: SN Ia host (SN 2011fe) }
+ngc1309: { name: NGC 1309, resolve: NGC 1309, kind: galaxy, role: SN Ia host }
+ngc1365: { name: NGC 1365, resolve: NGC 1365, kind: galaxy, role: SN Ia host }
+ngc1448: { name: NGC 1448, resolve: NGC 1448, kind: galaxy, role: SN Ia host }
+ngc2442: { name: NGC 2442, resolve: NGC 2442, kind: galaxy, role: SN Ia host }
+ngc3021: { name: NGC 3021, resolve: NGC 3021, kind: galaxy, role: SN Ia host }
+ngc3370: { name: NGC 3370, resolve: NGC 3370, kind: galaxy, role: SN Ia host }
+ngc3972: { name: NGC 3972, resolve: NGC 3972, kind: galaxy, role: SN Ia host }
+ngc3982: { name: NGC 3982, resolve: NGC 3982, kind: galaxy, role: SN Ia host }
+ngc4038: { name: NGC 4038, resolve: NGC 4038, kind: galaxy, aliases: [Antennae], role: SN Ia host }
+ngc4424: { name: NGC 4424, resolve: NGC 4424, kind: galaxy, role: SN Ia host }
+ngc4536: { name: NGC 4536, resolve: NGC 4536, kind: galaxy, role: SN Ia host }
+ngc4639: { name: NGC 4639, resolve: NGC 4639, kind: galaxy, role: SN Ia host }
+ngc5584: { name: NGC 5584, resolve: NGC 5584, kind: galaxy, role: SN Ia host }
+ngc5917: { name: NGC 5917, resolve: NGC 5917, kind: galaxy, role: SN Ia host }
+ngc7250: { name: NGC 7250, resolve: NGC 7250, kind: galaxy, role: SN Ia host }
+ugc9391: { name: UGC 9391, resolve: UGC 9391, kind: galaxy, role: SN Ia host }
+ngc1559: { name: NGC 1559, resolve: NGC 1559, kind: galaxy, role: SN Ia host (Mira distance) }
+
+# --- Megamaser galaxies (MCP) -------------------------------------------------
+ugc3789: { name: UGC 3789, resolve: UGC 3789, kind: galaxy, role: Megamaser disk }
+ngc6264: { name: NGC 6264, resolve: NGC 6264, kind: galaxy, role: Megamaser disk }
+ngc6323: { name: NGC 6323, resolve: NGC 6323, kind: galaxy, role: Megamaser disk }
+ngc5765b: { name: NGC 5765B, resolve: NGC 5765B, kind: galaxy, role: Megamaser disk }
+cgcg074-064: { name: CGCG 074-064, resolve: CGCG 074-064, kind: galaxy, role: Megamaser disk }
+
+# --- Time-delay lenses ---------------------------------------------------------
+b1608: { name: B1608+656, resolve: "CLASS B1608+656", kind: lensed-quasar, role: Time-delay lens }
+rxj1131: { name: RX J1131-1231, resolve: "RXS J1131-1231", kind: lensed-quasar, role: Time-delay lens }
+he0435: { name: HE 0435-1223, resolve: "HE 0435-1223", kind: lensed-quasar, role: Time-delay lens }
+sdss1206: { name: SDSS J1206+4332, resolve: "SDSS J1206+4332", kind: lensed-quasar, role: Time-delay lens }
+wfi2033: { name: WFI 2033-4723, resolve: "WFI J2033-4723", kind: lensed-quasar, role: Time-delay lens }
+pg1115: { name: PG 1115+080, resolve: "PG 1115+080", kind: lensed-quasar, role: Time-delay lens }
+des0408: { name: DES J0408-5354, resolve: "DES J0408-5354", kind: lensed-quasar, role: Time-delay lens }
+refsdal: { name: SN Refsdal (MACS J1149.5+2223), resolve: "MACS J1149.5+2223", kind: lensed-supernova, role: Lensed supernova host cluster }
+
+g165: { name: SN H0pe (PLCK G165.7+67.0), resolve: "PLCK G165.7+67.0", kind: lensed-supernova, role: Lensed supernova host cluster }
+
+# --- Gravitational-wave sirens -------------------------------------------------
+ngc4993: { name: NGC 4993, resolve: NGC 4993, kind: gw-host, aliases: [GW170817 host], role: Host of GW170817 }

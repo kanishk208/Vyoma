@@ -1,0 +1,38 @@
+# DRAFT seed record. Values typed from the paper abstract and must be
+# checked against the paper before status can become 'verified'.
+id: h0-2020-millon-tdcosmo
+short_name: TDCOSMO I 2020
+parameter: H0
+value: 74.2
+err_low: 1.6
+err_high: 1.6
+unit: km/s/Mpc
+as_reported: H0 = 74.2 ± 1.6 km/s/Mpc
+source_location: abstract
+method: time-delay-lensing
+probe: lensed-quasars
+datasets:
+- tdcosmo-lenses
+- h0licow-lenses
+- cosmograil
+calibrators: []
+model: lcdm
+priors:
+  tags:
+  - flat-geometry
+  text: Power-law and composite mass models.
+paper:
+  arxiv: '1912.08027'
+  refereed: true
+sky_objects:
+- b1608
+- rxj1131
+- he0435
+- sdss1206
+- wfi2033
+- pg1115
+- des0408
+entered_by: vyoma-seed
+verified_by: []
+date_entered: '2026-12-13'
+status: draft

@@ -1,0 +1,30 @@
+# DRAFT seed record. Values were typed from memory of the paper and must be
+# checked against the original before status can become 'verified'.
+id: h0-2020-dejaeger-snii
+short_name: SNe II 2020
+parameter: H0
+value: 75.8
+err_low: 4.9
+err_high: 5.2
+unit: km/s/Mpc
+as_reported: H0 = 75.8 +5.2 −4.9 km/s/Mpc
+source_location: abstract
+method: distance-ladder
+probe: snii
+datasets:
+- snii-sample
+- shoes-hst
+calibrators:
+- ngc4258
+- lmc
+model: model-independent
+priors:
+  tags:
+  - none
+paper:
+  arxiv: '2006.03412'
+  refereed: true
+entered_by: vyoma-seed
+verified_by: []
+date_entered: '2026-12-13'
+status: draft

@@ -1,0 +1,33 @@
+# DRAFT seed record. Values typed from the paper abstract and must be
+# checked against the paper before status can become 'verified'.
+id: h0-2024-breuval-smc
+short_name: SH0ES + SMC 2024
+parameter: H0
+value: 73.17
+err_low: 0.86
+err_high: 0.86
+unit: km/s/Mpc
+as_reported: H0 = 73.17 ± 0.86 km/s/Mpc
+source_location: abstract
+method: distance-ladder
+probe: cepheids-snia
+datasets:
+- shoes-hst
+- pantheon-plus
+- gaia-parallaxes
+calibrators:
+- ngc4258
+- lmc
+- smc
+- mw-cepheid-parallaxes
+model: model-independent
+priors:
+  tags:
+  - none
+paper:
+  arxiv: '2404.08038'
+notes: Adds the SMC as a fourth anchor to the SH0ES distance ladder.
+entered_by: vyoma-seed
+verified_by: []
+date_entered: '2026-12-13'
+status: draft

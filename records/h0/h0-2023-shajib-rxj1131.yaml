@@ -1,0 +1,31 @@
+# DRAFT seed record. Values typed from the paper abstract and must be
+# checked against the paper before status can become 'verified'.
+id: h0-2023-shajib-rxj1131
+short_name: RX J1131 2023
+parameter: H0
+value: 77.1
+err_low: 7.1
+err_high: 7.3
+unit: km/s/Mpc
+as_reported: H0 = 77.1 +7.3 −7.1 km/s/Mpc
+source_location: abstract
+method: time-delay-lensing
+probe: lensed-quasars
+datasets:
+- tdcosmo-lenses
+- cosmograil
+calibrators: []
+model: lcdm
+priors:
+  tags:
+  - flat-geometry
+paper:
+  arxiv: '2301.02656'
+  refereed: true
+sky_objects:
+- rxj1131
+notes: Single lens with spatially resolved stellar kinematics.
+entered_by: vyoma-seed
+verified_by: []
+date_entered: '2026-12-13'
+status: draft

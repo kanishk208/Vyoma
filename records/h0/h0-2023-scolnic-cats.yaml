@@ -1,0 +1,29 @@
+# DRAFT seed record. Values typed from the paper abstract and must be
+# checked against the paper before status can become 'verified'.
+id: h0-2023-scolnic-cats
+short_name: CATS TRGB 2023
+parameter: H0
+value: 73.22
+err_low: 2.06
+err_high: 2.06
+unit: km/s/Mpc
+as_reported: H0 = 73.22 ± 2.06 km/s/Mpc
+source_location: abstract
+method: distance-ladder
+probe: trgb-snia
+datasets:
+- edd-trgb
+- pantheon-plus
+calibrators:
+- ngc4258
+model: model-independent
+priors:
+  tags:
+  - none
+paper:
+  arxiv: '2304.06693'
+  refereed: true
+entered_by: vyoma-seed
+verified_by: []
+date_entered: '2026-12-13'
+status: draft

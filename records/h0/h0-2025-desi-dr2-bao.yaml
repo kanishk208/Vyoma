@@ -1,0 +1,33 @@
+# DRAFT seed record. Values were typed from memory of the paper and must be
+# checked against the original before status can become 'verified'.
+id: h0-2025-desi-dr2-bao
+short_name: DESI DR2 BAO
+parameter: H0
+value: 68.51
+err_low: 0.58
+err_high: 0.58
+unit: km/s/Mpc
+as_reported: H0 = (68.51 ± 0.58) km/s/Mpc
+source_location: paper body (check; not quoted in the abstract)
+method: bao
+probe: bao-bbn-theta
+datasets:
+- desi-dr2-bao
+- bbn-deuterium
+- planck-2018
+calibrators: []
+model: lcdm
+priors:
+  tags:
+  - bbn-prior
+  - cmb-theta-prior
+  - flat-geometry
+  text: DESI DR2 BAO + BBN + CMB acoustic angle θ*.
+paper:
+  arxiv: '2503.14738'
+supersedes:
+- h0-2024-desi-dr1-bao
+entered_by: vyoma-seed
+verified_by: []
+date_entered: '2026-12-13'
+status: draft

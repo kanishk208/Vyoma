@@ -1,0 +1,29 @@
+# DRAFT seed record. Values were typed from memory of the paper and must be
+# checked against the original before status can become 'verified'.
+id: h0-2017-abbott-gw170817
+short_name: GW170817
+parameter: H0
+value: 70.0
+err_low: 8.0
+err_high: 12.0
+unit: km/s/Mpc
+as_reported: H0 = 70.0 +12.0 −8.0 km/s/Mpc
+source_location: abstract
+method: gw-siren
+probe: bns-merger
+datasets:
+- ligo-virgo-o2
+calibrators: []
+model: model-independent
+priors:
+  tags:
+  - none
+paper:
+  arxiv: '1710.05835'
+  refereed: true
+sky_objects:
+- ngc4993
+entered_by: vyoma-seed
+verified_by: []
+date_entered: '2026-12-13'
+status: draft

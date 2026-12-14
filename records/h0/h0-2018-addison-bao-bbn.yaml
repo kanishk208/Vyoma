@@ -1,0 +1,30 @@
+# DRAFT seed record. Values were typed from memory of the paper and must be
+# checked against the original before status can become 'verified'.
+id: h0-2018-addison-bao-bbn
+short_name: BAO+BBN 2018
+parameter: H0
+value: 66.98
+err_low: 1.18
+err_high: 1.18
+unit: km/s/Mpc
+as_reported: H0 = 66.98 ± 1.18 km/s/Mpc
+source_location: abstract
+method: bao
+probe: bao-bbn
+datasets:
+- sdss-bao
+- 6dfgs
+- bbn-deuterium
+calibrators: []
+model: lcdm
+priors:
+  tags:
+  - bbn-prior
+  - flat-geometry
+paper:
+  arxiv: '1707.06547'
+  refereed: true
+entered_by: vyoma-seed
+verified_by: []
+date_entered: '2026-12-13'
+status: draft

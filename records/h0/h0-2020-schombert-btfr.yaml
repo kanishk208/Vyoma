@@ -1,0 +1,32 @@
+# DRAFT seed record. Values were typed from memory of the paper and must be
+# checked against the original before status can become 'verified'.
+id: h0-2020-schombert-btfr
+short_name: BTFR 2020
+parameter: H0
+value: 75.1
+err_low: 2.75
+err_high: 2.75
+unit: km/s/Mpc
+as_reported: H0 = 75.1 ± 2.3 (stat) ± 1.5 (sys) km/s/Mpc
+source_location: abstract
+atlas_derived:
+- errors
+derivation_note: Statistical and systematic errors combined in quadrature.
+method: distance-ladder
+probe: btfr
+datasets:
+- sparc
+calibrators:
+- ngc4258
+- lmc
+model: model-independent
+priors:
+  tags:
+  - none
+paper:
+  arxiv: '2006.08615'
+  refereed: true
+entered_by: vyoma-seed
+verified_by: []
+date_entered: '2026-12-13'
+status: draft

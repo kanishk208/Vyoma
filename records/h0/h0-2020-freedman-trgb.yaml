@@ -1,0 +1,34 @@
+# DRAFT seed record. Values typed from the paper abstract and must be
+# checked against the paper before status can become 'verified'.
+id: h0-2020-freedman-trgb
+short_name: CCHP TRGB 2020
+parameter: H0
+value: 69.6
+err_low: 1.9
+err_high: 1.9
+unit: km/s/Mpc
+as_reported: H0 = 69.6 ± 0.8 (stat) ± 1.7 (sys) km/s/Mpc
+source_location: abstract
+atlas_derived:
+- errors
+derivation_note: Statistical and systematic errors combined in quadrature.
+method: distance-ladder
+probe: trgb-snia
+datasets:
+- cchp-hst
+- csp
+calibrators:
+- lmc
+model: model-independent
+priors:
+  tags:
+  - none
+paper:
+  arxiv: '2002.01550'
+  refereed: true
+supersedes:
+- h0-2019-freedman-trgb
+entered_by: vyoma-seed
+verified_by: []
+date_entered: '2026-12-13'
+status: draft

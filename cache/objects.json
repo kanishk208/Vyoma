@@ -1,0 +1,320 @@
+{
+  "NGC 4258": {
+    "ra": 184.740083,
+    "dec": 47.303719,
+    "otype": "Sy2",
+    "morph": "SAB",
+    "main_id": "M 106",
+    "resolver": "Simbad",
+    "z": 0.00169195
+  },
+  "LMC": {
+    "ra": 80.894167,
+    "dec": -69.756111,
+    "otype": "G",
+    "morph": "SB(s)m",
+    "main_id": "NAME LMC",
+    "resolver": "Simbad",
+    "z": 0.000875
+  },
+  "SMC": {
+    "ra": 13.158333,
+    "dec": -72.800278,
+    "otype": "G",
+    "morph": "dIrr",
+    "main_id": "NAME SMC",
+    "resolver": "Simbad",
+    "z": 0.000486
+  },
+  "M101": {
+    "ra": 210.802429,
+    "dec": 54.34875,
+    "otype": "GiP",
+    "morph": "S_AB",
+    "main_id": "M 101",
+    "resolver": "Simbad",
+    "z": 0.000811
+  },
+  "NGC 1309": {
+    "ra": 50.527312,
+    "dec": -15.399942,
+    "otype": "GiG",
+    "morph": "SA(s)bc",
+    "main_id": "NGC  1309",
+    "resolver": "Simbad",
+    "z": 0.007113
+  },
+  "NGC 1365": {
+    "ra": 53.401908,
+    "dec": -36.140658,
+    "otype": "Sy1",
+    "morph": "SB(s)b",
+    "main_id": "NGC  1365",
+    "resolver": "Simbad",
+    "z": 0.0050906
+  },
+  "NGC 1448": {
+    "ra": 56.132979,
+    "dec": -44.644828,
+    "otype": "EmG",
+    "morph": "SAcd?",
+    "main_id": "NGC  1448",
+    "resolver": "Simbad",
+    "z": 0.003888
+  },
+  "NGC 2442": {
+    "ra": 114.099042,
+    "dec": -69.530833,
+    "otype": "LIN",
+    "morph": "SAB(s)bcpec",
+    "main_id": "NGC  2442",
+    "resolver": "Simbad",
+    "z": 0.004834
+  },
+  "NGC 3021": {
+    "ra": 147.738107,
+    "dec": 33.553593,
+    "otype": "GiG",
+    "morph": "SA",
+    "main_id": "NGC  3021",
+    "resolver": "Simbad",
+    "z": 0.005164
+  },
+  "NGC 3370": {
+    "ra": 161.766973,
+    "dec": 17.273699,
+    "otype": "GiG",
+    "morph": "SABc",
+    "main_id": "NGC  3370",
+    "resolver": "Simbad",
+    "z": 0.004253
+  },
+  "NGC 3972": {
+    "ra": 178.937877,
+    "dec": 55.320735,
+    "otype": "GiG",
+    "morph": "SA",
+    "main_id": "NGC  3972",
+    "resolver": "Simbad",
+    "z": 0.002822
+  },
+  "NGC 3982": {
+    "ra": 179.117269,
+    "dec": 55.125239,
+    "otype": "Sy2",
+    "morph": "S_AB",
+    "main_id": "NGC  3982",
+    "resolver": "Simbad",
+    "z": 0.003704
+  },
+  "NGC 4038": {
+    "ra": 180.470842,
+    "dec": -18.867589,
+    "otype": "EmG",
+    "morph": "SB(s)mpec",
+    "main_id": "NGC  4038",
+    "resolver": "Simbad",
+    "z": 0.005577
+  },
+  "NGC 4424": {
+    "ra": 186.798226,
+    "dec": 9.420647,
+    "otype": "H2G",
+    "morph": "SA_B",
+    "main_id": "NGC  4424",
+    "resolver": "Simbad",
+    "z": 0.001421
+  },
+  "NGC 4536": {
+    "ra": 188.613037,
+    "dec": 2.18788,
+    "otype": "H2G",
+    "morph": "SAB",
+    "main_id": "NGC  4536",
+    "resolver": "Simbad",
+    "z": 0.006011
+  },
+  "NGC 4639": {
+    "ra": 190.718244,
+    "dec": 13.257418,
+    "otype": "Sy1",
+    "morph": "SA_B",
+    "main_id": "NGC  4639",
+    "resolver": "Simbad",
+    "z": 0.003272
+  },
+  "NGC 5584": {
+    "ra": 215.599212,
+    "dec": -0.38745,
+    "otype": "EmG",
+    "morph": "SA",
+    "main_id": "NGC  5584",
+    "resolver": "Simbad",
+    "z": 0.005525
+  },
+  "NGC 5917": {
+    "ra": 230.385625,
+    "dec": -7.377089,
+    "otype": "GiP",
+    "morph": null,
+    "main_id": "NGC  5917",
+    "resolver": "Simbad",
+    "z": 0.006451
+  },
+  "NGC 7250": {
+    "ra": 334.574067,
+    "dec": 40.562406,
+    "otype": "AG?",
+    "morph": "Sd",
+    "main_id": "NGC  7250",
+    "resolver": "Simbad",
+    "z": 0.003903
+  },
+  "UGC 9391": {
+    "ra": 218.653871,
+    "dec": 59.338262,
+    "otype": "LSB",
+    "morph": "SA_B",
+    "main_id": "Z 296-13",
+    "resolver": "Simbad",
+    "z": 0.00635
+  },
+  "NGC 1559": {
+    "ra": 64.398962,
+    "dec": -62.783681,
+    "otype": "GiG",
+    "morph": "SB(s)cd",
+    "main_id": "NGC  1559",
+    "resolver": "Simbad",
+    "z": 0.004326
+  },
+  "UGC 3789": {
+    "ra": 109.878717,
+    "dec": 59.355133,
+    "otype": "Sy2",
+    "morph": "SBab",
+    "main_id": "Z 286-10",
+    "resolver": "Simbad",
+    "z": 0.010622
+  },
+  "NGC 6264": {
+    "ra": 254.317197,
+    "dec": 27.849604,
+    "otype": "Sy2",
+    "morph": "2.64",
+    "main_id": "NGC  6264",
+    "resolver": "Simbad",
+    "z": 0.03384
+  },
+  "NGC 6323": {
+    "ra": 258.325189,
+    "dec": 43.782437,
+    "otype": "GiG",
+    "morph": "Sab",
+    "main_id": "NGC  6323",
+    "resolver": "Simbad",
+    "z": 0.025925
+  },
+  "NGC 5765B": {
+    "ra": 222.714606,
+    "dec": 5.114487,
+    "otype": "Sy2",
+    "morph": "S",
+    "main_id": "NGC  5765B",
+    "resolver": "Simbad",
+    "z": 0.02754
+  },
+  "CGCG 074-064": {
+    "ra": 210.768491,
+    "dec": 8.947582,
+    "otype": "G",
+    "morph": null,
+    "main_id": "CGCG 074-064",
+    "resolver": "NED"
+  },
+  "CLASS B1608+656": {
+    "ra": 242.308071,
+    "dec": 65.541084,
+    "otype": "rG",
+    "morph": null,
+    "main_id": "NVSS J160914+653229",
+    "resolver": "Simbad",
+    "z": 1.394
+  },
+  "HE 0435-1223": {
+    "ra": 69.56198,
+    "dec": -12.28739,
+    "otype": "QSO",
+    "morph": null,
+    "main_id": "[VV2006] J043814.8-122314",
+    "resolver": "Simbad",
+    "z": 1.69606
+  },
+  "SDSS J1206+4332": {
+    "ra": 181.62353,
+    "dec": 43.538219,
+    "otype": "QSO",
+    "morph": null,
+    "main_id": "SDSS J1206+4332",
+    "resolver": "NED"
+  },
+  "WFI J2033-4723": {
+    "ra": 308.42475,
+    "dec": -47.395194,
+    "otype": "QSO",
+    "morph": null,
+    "main_id": "WFI J2033-4723",
+    "resolver": "NED"
+  },
+  "PG 1115+080": {
+    "ra": 169.570628,
+    "dec": 7.766176,
+    "otype": "QSO",
+    "morph": null,
+    "main_id": "QSO B1115+080A",
+    "resolver": "Simbad",
+    "z": 1.73299
+  },
+  "DES J0408-5354": {
+    "ra": 62.09132,
+    "dec": -53.90026,
+    "otype": "QSO",
+    "morph": null,
+    "main_id": "DES J0408-5354",
+    "resolver": "NED"
+  },
+  "MACS J1149.5+2223": {
+    "ra": 177.399167,
+    "dec": 22.398611,
+    "otype": "ClG",
+    "morph": null,
+    "main_id": "MCS J1149.5+2223",
+    "resolver": "Simbad",
+    "z": 0.545
+  },
+  "NGC 4993": {
+    "ra": 197.448712,
+    "dec": -23.383976,
+    "otype": "Sy2",
+    "morph": "-2.6",
+    "main_id": "NGC  4993",
+    "resolver": "Simbad",
+    "z": 0.009787
+  },
+  "RXS J1131-1231": {
+    "ra": 172.964776,
+    "dec": -12.532959,
+    "otype": "QSO",
+    "morph": null,
+    "main_id": "RXS J1131-1231",
+    "resolver": "NED"
+  },
+  "PLCK G165.7+67.0": {
+    "ra": 171.810417,
+    "dec": 42.473611,
+    "otype": "G",
+    "morph": null,
+    "main_id": "PLCK G165.7+67.0",
+    "resolver": "NED"
+  }
+}

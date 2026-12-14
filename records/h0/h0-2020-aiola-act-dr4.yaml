@@ -1,0 +1,27 @@
+# DRAFT seed record. Values typed from the paper abstract and must be
+# checked against the paper before status can become 'verified'.
+id: h0-2020-aiola-act-dr4
+short_name: ACT DR4 2020
+parameter: H0
+value: 67.9
+err_low: 1.5
+err_high: 1.5
+unit: km/s/Mpc
+as_reported: H0 = 67.9 ± 1.5 km/s/Mpc
+source_location: abstract
+method: cmb
+probe: cmb-power-spectra
+datasets:
+- act-dr4
+calibrators: []
+model: lcdm
+priors:
+  tags:
+  - flat-geometry
+paper:
+  arxiv: '2007.07288'
+  refereed: true
+entered_by: vyoma-seed
+verified_by: []
+date_entered: '2026-12-13'
+status: draft

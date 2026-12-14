@@ -1,0 +1,124 @@
+# Controlled vocabularies for Vyoma records.
+# Every record field marked "controlled" must use a key from this file.
+# Add new terms by pull request; never rename a key once records use it.
+
+parameters:
+  H0:
+    label: "H₀"
+    unit: km/s/Mpc          # canonical unit; convert h, Mpc/h etc. on entry
+    plausible: [40, 100]    # validator warns outside this range
+    description: Hubble constant
+  S8:
+    label: "S₈"
+    unit: dimensionless
+    plausible: [0.5, 1.1]
+    description: "sigma8 * sqrt(Omega_m / 0.3)"
+  sigma8:
+    label: "σ₈"
+    unit: dimensionless
+    plausible: [0.5, 1.1]
+    description: Amplitude of matter fluctuations in 8 Mpc/h spheres
+  Omega_m:
+    label: "Ωₘ"
+    unit: dimensionless
+    plausible: [0.1, 0.6]
+    description: Matter density parameter
+  w0:
+    label: "w₀"
+    unit: dimensionless
+    plausible: [-2.5, 0.5]
+    description: Dark energy equation of state today
+  wa:
+    label: "wₐ"
+    unit: dimensionless
+    plausible: [-4, 3]
+    description: Dark energy equation of state evolution
+
+# Broad method families. `regime` groups methods on plots.
+methods:
+  distance-ladder:
+    label: Distance ladder
+    regime: late
+  megamaser:
+    label: Water megamasers
+    regime: late
+  time-delay-lensing:
+    label: Time-delay lensing
+    regime: late
+  gw-siren:
+    label: Standard sirens
+    regime: late
+  cmb:
+    label: CMB
+    regime: early
+  bao:
+    label: BAO + BBN
+    regime: early
+
+# Specific probes within a method.
+probes:
+  cepheids-snia: { label: "Cepheids + SNe Ia", method: distance-ladder }
+  trgb-snia: { label: "TRGB + SNe Ia", method: distance-ladder }
+  miras-snia: { label: "Miras + SNe Ia", method: distance-ladder }
+  sbf: { label: "Surface brightness fluctuations", method: distance-ladder }
+  btfr: { label: "Baryonic Tully-Fisher", method: distance-ladder }
+  tully-fisher: { label: "Tully-Fisher relation", method: distance-ladder }
+  dark-sirens: { label: "Dark sirens + galaxy catalogs", method: gw-siren }
+  snii: { label: "SNe II (Cepheid/TRGB calibrated)", method: distance-ladder }
+  maser-disks: { label: "Megamaser disk geometry", method: megamaser }
+  lensed-quasars: { label: "Lensed quasars", method: time-delay-lensing }
+  lensed-supernova: { label: "Lensed supernova", method: time-delay-lensing }
+  bns-merger: { label: "Binary neutron star + counterpart", method: gw-siren }
+  cmb-power-spectra: { label: "CMB temperature + polarization", method: cmb }
+  bao-bbn: { label: "BAO + BBN", method: bao }
+  bao-bbn-theta: { label: "BAO + BBN + CMB θ*", method: bao }
+
+# Cosmological model assumed by the measurement.
+# Rule: values are NEVER converted across models.
+models:
+  model-independent:
+    label: Model-independent
+    description: Local Hubble flow; no cosmological model beyond low-z expansion.
+  lcdm:
+    label: "ΛCDM"
+    description: Flat ΛCDM unless stated in priors.
+  wcdm:
+    label: "wCDM"
+  w0wacdm:
+    label: "w₀wₐCDM"
+
+prior_tags:
+  - none
+  - bbn-prior
+  - cmb-theta-prior
+  - ns-prior
+  - omega-m-prior
+  - flat-geometry
+  - neff-fixed
+
+# What the atlas computed itself (never silently).
+atlas_derived:
+  - value          # e.g. S8 computed from sigma8 and Omega_m
+  - errors         # e.g. stat and sys combined in quadrature
+  - symmetrized    # asymmetric errors averaged (avoid)
+  - unit           # unit converted, e.g. h -> km/s/Mpc
+
+statuses:
+  draft: Entered but not yet checked by a second person.
+  verified: Checked against the paper by a second reviewer.
+  retracted: Kept for history; do not use.
+
+object_kinds:
+  - galaxy
+  - satellite-galaxy
+  - lensed-quasar
+  - lensed-supernova
+  - gw-host
+  - calibration-set   # no single position, e.g. Milky Way Cepheid parallaxes
+
+dataset_kinds:
+  - survey
+  - sample
+  - prior
+  - compilation
+  - instrument-program

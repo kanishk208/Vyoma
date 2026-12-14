@@ -1,0 +1,9 @@
+The measurement records (records/), catalogs (catalog/), schema (schema/) and the
+generated data bundle (site/data/vyoma.json) are licensed under the
+Creative Commons Attribution 4.0 International License (CC BY 4.0).
+
+https://creativecommons.org/licenses/by/4.0/
+
+When you reuse them, cite Vyoma and the original papers each record points to.
+Paper abstracts included in the data bundle come from the arXiv API.
+Object positions and types come from SIMBAD, NED and VizieR (CDS / NASA-IPAC).

@@ -1,0 +1,35 @@
+# Copy to records/<parameter>/<id>.yaml and fill in. See CONTRIBUTING.md.
+id: h0-2026-author-label
+short_name: Label 2026
+parameter: H0
+value: 70.0
+err_low: 1.0
+err_high: 1.0
+unit: km/s/Mpc
+as_reported: "H0 = 70.0 ± 1.0 km/s/Mpc"
+source_location: abstract
+# atlas_derived: [errors]
+# derivation_note: Statistical and systematic errors combined in quadrature.
+method: distance-ladder
+probe: cepheids-snia
+datasets:
+  - shoes-hst
+calibrators:
+  - ngc4258
+model: model-independent
+priors:
+  tags: [none]
+  # text: Free-text description of priors.
+# redshift_range: [0.01, 0.15]
+paper:
+  arxiv: "2601.00000"
+  # doi: 10.xxxx/xxxxx
+  # refereed: true
+sky_objects: []
+# footprint: {type: allsky, survey: planck}
+supersedes: []
+notes: ""
+entered_by: your-name
+verified_by: []
+date_entered: "2026-01-01"
+status: draft

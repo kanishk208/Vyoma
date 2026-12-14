@@ -1,0 +1,83 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://vyoma.example/schema/measurement.schema.json",
+  "title": "Vyoma measurement record",
+  "description": "One published cosmology measurement. Controlled-list values are checked against schema/vocab.yaml by tools/validate.py.",
+  "type": "object",
+  "additionalProperties": false,
+  "required": [
+    "id", "parameter", "value", "err_low", "err_high", "unit", "as_reported",
+    "method", "probe", "datasets", "model", "priors", "paper",
+    "entered_by", "verified_by", "date_entered", "status"
+  ],
+  "properties": {
+    "id": {
+      "type": "string",
+      "pattern": "^[a-z0-9]+-[0-9]{4}-[a-z0-9-]+$",
+      "description": "Stable slug: <parameter>-<year>-<first-author>-<label>. Must match the file name."
+    },
+    "short_name": { "type": "string", "maxLength": 40, "description": "Label used on plots, e.g. 'SH0ES 2022'." },
+    "parameter": { "type": "string" },
+    "value": { "type": "number" },
+    "err_low": { "type": "number", "exclusiveMinimum": 0 },
+    "err_high": { "type": "number", "exclusiveMinimum": 0 },
+    "unit": { "type": "string" },
+    "as_reported": { "type": "string", "minLength": 1, "description": "The paper's exact wording of the result." },
+    "source_location": { "type": "string", "description": "Where in the paper: 'abstract', 'Table 5', 'Eq. 12'." },
+    "atlas_derived": {
+      "type": "array", "items": { "type": "string" }, "uniqueItems": true,
+      "description": "What Vyoma computed rather than copied (see vocab atlas_derived)."
+    },
+    "derivation_note": { "type": "string" },
+    "method": { "type": "string" },
+    "probe": { "type": "string" },
+    "datasets": { "type": "array", "items": { "type": "string" }, "uniqueItems": true },
+    "calibrators": { "type": "array", "items": { "type": "string" }, "uniqueItems": true },
+    "model": { "type": "string" },
+    "priors": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": ["tags"],
+      "properties": {
+        "tags": { "type": "array", "items": { "type": "string" }, "minItems": 1, "uniqueItems": true },
+        "text": { "type": "string" }
+      }
+    },
+    "redshift_range": {
+      "type": "array", "items": { "type": "number", "minimum": 0 }, "minItems": 2, "maxItems": 2
+    },
+    "paper": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": ["arxiv"],
+      "properties": {
+        "arxiv": { "type": "string", "pattern": "^([0-9]{4}\\.[0-9]{4,5}|[a-z-]+/[0-9]{7})$" },
+        "doi": { "type": "string", "pattern": "^10\\..+/.+$" },
+        "bibcode": { "type": "string", "minLength": 19, "maxLength": 19 },
+        "refereed": { "type": "boolean" }
+      }
+    },
+    "sky_objects": {
+      "type": "array", "items": { "type": "string" }, "uniqueItems": true,
+      "description": "Object ids (catalog/objects.yaml) shown as the result layer. Calibrators are added automatically."
+    },
+    "footprint": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": ["type"],
+      "properties": {
+        "type": { "enum": ["allsky", "moc", "circle"] },
+        "url": { "type": "string" },
+        "ra": { "type": "number" }, "dec": { "type": "number" }, "radius_deg": { "type": "number" },
+        "survey": { "type": "string", "description": "HiPS survey key to switch to when shown on sky." }
+      }
+    },
+    "supersedes": { "type": "array", "items": { "type": "string" }, "uniqueItems": true },
+    "notes": { "type": "string" },
+    "entered_by": { "type": "string", "minLength": 1 },
+    "verified_by": { "type": "array", "items": { "type": "string" }, "uniqueItems": true },
+    "date_entered": { "type": "string", "format": "date" },
+    "date_verified": { "type": "string", "format": "date" },
+    "status": { "type": "string" }
+  }
+}

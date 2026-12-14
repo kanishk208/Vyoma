@@ -1,0 +1,33 @@
+# DRAFT seed record. Values were typed from memory of the paper and must be
+# checked against the original before status can become 'verified'.
+id: h0-2024-freedman-cchp-jwst
+short_name: CCHP JWST 2024
+parameter: H0
+value: 70.39
+err_low: 1.94
+err_high: 1.94
+unit: km/s/Mpc
+as_reported: H0 = 70.39 ± 1.22 (stat) ± 1.33 (sys) ± 0.70 (σSN) km/s/Mpc
+source_location: abstract
+atlas_derived:
+- errors
+derivation_note: Three error terms combined in quadrature.
+method: distance-ladder
+probe: trgb-snia
+datasets:
+- cchp-jwst
+- csp
+calibrators:
+- ngc4258
+model: model-independent
+priors:
+  tags:
+  - none
+paper:
+  arxiv: '2408.06153'
+supersedes:
+- h0-2021-freedman-trgb
+entered_by: vyoma-seed
+verified_by: []
+date_entered: '2026-12-13'
+status: draft

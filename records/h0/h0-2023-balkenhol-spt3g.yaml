@@ -1,0 +1,27 @@
+# DRAFT seed record. Values were typed from memory of the paper and must be
+# checked against the original before status can become 'verified'.
+id: h0-2023-balkenhol-spt3g
+short_name: SPT-3G 2018
+parameter: H0
+value: 68.3
+err_low: 1.5
+err_high: 1.5
+unit: km/s/Mpc
+as_reported: H0 = 68.3 ± 1.5 km/s/Mpc
+source_location: abstract
+method: cmb
+probe: cmb-power-spectra
+datasets:
+- spt-3g-2018
+calibrators: []
+model: lcdm
+priors:
+  tags:
+  - flat-geometry
+paper:
+  arxiv: '2212.05642'
+  refereed: true
+entered_by: vyoma-seed
+verified_by: []
+date_entered: '2026-12-13'
+status: draft
